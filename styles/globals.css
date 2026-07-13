@@ -1,0 +1,1936 @@
+/* Global styles for the prototype.  You can extend or replace these rules. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height:100%;
+  overflow-x: hidden; 
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buttonContainer{
+  display: flex;
+  gap: 10px;
+  border-radius: 3.125rem;
+}
+
+.heroSection{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+} 
+
+button{
+   border-radius: 20px;
+   padding: 15px 30px;
+    font-size: 18px;
+
+    border: none;
+    border-radius: 25px;
+
+    background-color: black;
+    color: white;
+
+    cursor: pointer;
+  
+}
+
+.footer {
+    clear: both;
+    margin-top: 50px;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin-top: 20px;
+    width: 100%;
+    align-items: center;
+}
+
+.footerText {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.socialLinks {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.socialLinks img {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.socialLinks img:hover {
+    transform: scale(1.1);
+}
+
+.sectionHeader {
+    display: flex;
+    justify-content: flex-start;
+
+    padding-left: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.primaryButton {
+    position: absolute;
+    left: 20px;
+    top: 10px;
+
+    padding: 12px 24px;
+    border: none;
+    border-radius: 20px;
+
+    background-color: black;
+    color: white;
+
+    cursor: pointer;
+}
+
+.heroHeader {
+    position: relative;
+    min-height: 80px;
+}
+
+.welcomeHeading {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom:10px;
+}
+
+.personaSection {
+    margin-top: 10px;
+}
+
+.subHeading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cardGrid {
+    display: grid;
+
+    grid-template-columns:
+      repeat(auto-fit, minmax(450px, 1fr));
+
+    gap: 25px;
+
+    padding: 20px 40px;
+     
+    margin-bottom: 50px;
+}
+
+.personaCard {
+    border: 2px solid #d1d5db;
+    border-radius: 20px;
+
+    padding: 20px;
+
+    background-color: white;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+   
+}
+
+.cardTop {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 20px;
+}
+
+.cardInfo {
+    flex: 1;
+
+    text-align: left;
+}
+
+.imageSection {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 15px;
+}
+
+.personaImage {
+    width: 130px;
+    height: 130px;
+
+    border-radius: 12px;
+
+    object-fit: cover;
+}
+
+.personaName {
+    font-size: 2rem;
+
+    margin-bottom: 15px;
+}
+
+.infoRow {
+    margin-bottom: 10px;
+
+    font-size: 1.15rem;
+
+    line-height: 1.6;
+}
+
+.knowMoreBtn {
+   width: 180px;
+
+    padding: 10px 16px;
+
+    font-size: 14px;
+
+    white-space: nowrap;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: black;
+    color: white;
+
+    cursor: pointer;
+}
+
+.descriptionSection {
+    border-top: 1px solid #ddd;
+
+    padding-top: 15px;
+
+    margin-top: 10px;
+
+    text-align: left;
+
+    min-height: 50px;
+}
+
+.talkBtn {
+    width: 100%;
+
+    margin-top: 20px;
+  
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: black;
+
+    color: white;
+
+    font-size:18px;
+
+    cursor: pointer;
+}
+
+
+/* CHAT PAGE */
+
+.chatPage{
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    overflow:hidden;
+}
+
+.chatHeader{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:30px;
+}
+
+.personaName{
+    font-size:2rem;
+    text-transform:capitalize;
+    margin-top:20px; /* adjust 15-25px if needed */
+    margin-bottom:0;
+    line-height:1;
+}
+
+.chatLayout{
+    display:flex;
+    align-items:flex-start;
+    gap:60px;
+}
+
+.sidebar{
+    width:220px;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    margin-top:0;
+}
+
+.rateBtn{
+    width:140px;
+    height:45px;
+
+    font-size:16px;
+}
+
+.messageCounter {
+    width: 180px;
+    height: 95px;
+
+    margin-top: 40px;      
+
+    background: #ffffff;
+
+    border: 1px solid #d6d6d6;
+
+    border-radius: 12px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    line-height: 1.4;
+}
+
+.messageCounter p{
+    margin:0;
+}
+
+.messageCounter h3{
+    font-size: 28px;
+    font-weight: 800;
+}
+
+
+.chatArea{
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;  /* important */
+
+    padding-top:20px;    
+}
+
+.botBubble{
+    width:700px;
+
+    max-width:80%;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    background:#f2f2f2;
+
+    text-align:center;
+
+    line-height:1.7;
+}
+
+.userBubble {
+    max-width: 70%;
+    background: #2563eb;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 18px;
+    border-bottom-right-radius: 6px;
+    font-size: 15px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.aiBubble {
+    max-width: 70%;
+    background: #f3f4f6;
+    color: #111827;
+    padding: 12px 18px;
+    border-radius: 18px;
+    border-bottom-left-radius: 6px;
+    font-size: 15px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.inputContainer{
+    margin-top:auto;
+
+    display:flex;
+
+    gap:15px;
+}
+
+.inputContainer input{
+    flex:1;
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+.inputContainer button{
+    width:140px;
+}
+
+.personaHeader{
+    display:flex;
+    align-items:flex-start;
+    gap:40px;
+}
+
+
+.personaAvatar{
+    border-radius:50%;
+}
+
+.introSection{
+     width:100%;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    margin-top:0;
+
+    padding-top:0;
+}
+
+.introSection h2{
+    font-size:42px;
+
+    margin-bottom:20px;
+}
+
+.chatMain{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    overflow:hidden;
+}
+
+.chatContent{
+
+    flex:1;
+
+    display:flex;
+
+    overflow:hidden;
+}
+
+.chatSidebar{
+
+    width:250px;
+
+    flex-shrink:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    padding-top:30px;
+
+    overflow:hidden;
+}
+
+.introSection{
+    text-align: center;
+
+    margin-top: 20px;
+   
+}
+
+.introSection h2{
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.inputArea {
+    padding: 20px;
+    padding-bottom: max(30px, env(safe-area-inset-bottom, 30px));
+    border-top: 1px solid #ddd;
+    display: flex;
+    gap: 12px;
+    background: white;
+    flex-shrink: 0;
+}
+
+.messageInput{
+    width: 800px;
+
+    max-width: 75%;
+
+    height: 55px;
+
+    padding: 0 20px;
+
+    border: 1px solid #ccc;
+    border-radius: 15px;
+
+    font-size: 16px;
+}
+
+
+.chatMessages{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+}
+
+.userMessageContainer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.aiMessageContainer {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.sendButton{
+    width: 120px;
+    height: 55px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: black;
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.verticalDivider{
+
+    width:1px;
+
+    background:#ddd;
+
+    height:100%;
+}
+
+
+.feedbackPage{
+    max-width:1200px;
+    margin:auto;
+    padding:40px;
+}
+
+.feedbackTop{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+
+    align-items: center;
+
+    gap: 40px;
+
+    margin-bottom: 70px;
+}
+
+.personaGroup{
+    display:flex;
+    gap:15px;
+}
+
+.feedbackBanner{
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+    object-position: center top;
+
+    border-radius: 15px;
+    border: 2px solid #ddd;
+}
+
+.feedbackIntro{
+    width:550px;
+}
+
+.feedbackIntro h1{
+    margin-bottom:20px;
+}
+
+.feedbackIntro p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.ratingSection{
+    display:flex;
+    align-items:center;
+
+    gap:40px;
+
+    margin-bottom:50px;
+}
+
+.ratingSection h2{
+    width:350px;
+    margin:0;
+}
+
+.ratingBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ratingBox input {
+  width: 70px;
+  height: 50px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+}
+
+.ratingBox span {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.ratingInput{
+    width: 90px;
+    height: 60px;
+
+    text-align: center;
+
+    font-size: 24px;
+    font-weight: 600;
+
+    border: 2px solid #ccc;
+    border-radius: 12px;
+}
+
+.experienceSection{
+    display: grid;
+
+    grid-template-columns: 350px auto;
+
+    align-items: start;
+
+    gap: 40px;
+
+    margin-bottom: 40px;
+}
+
+.experienceSection h2{
+    width:350px;
+}
+
+.feedbackTextarea{
+    width: 100%;
+    max-width: 700px;
+
+    height: 250px;
+
+    padding: 20px;
+
+    border: 2px solid #ccc;
+    border-radius: 15px;
+
+    resize: none;
+
+    font-size: 16px;
+}
+
+.submitContainer{
+    display: flex;
+    justify-content: center;
+
+    margin-top: 20px;
+}
+
+.submitButton{
+    width:250px;
+    height:60px;
+
+    font-size:18px;
+}
+
+.profilePage{
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    min-height:80vh;
+
+    padding:40px;
+}
+
+.profileCard{
+    width:900px;
+
+    border:2px solid #ddd;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    background:white;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.profileTitle{
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.profileRow{
+    display:grid;
+
+    grid-template-columns:
+      120px
+      1fr
+      180px;
+
+    align-items:center;
+
+    gap:30px;
+
+    margin-bottom:50px;
+}
+
+.profileLabel{
+    font-size:28px;
+    font-weight:600;
+}
+
+.profileValue{
+    border-bottom:2px solid #999;
+
+    padding-bottom:10px;
+
+    font-size:22px;
+}
+
+.changeBtn{
+    height:50px;
+
+    font-size:16px;
+
+    border:none;
+    border-radius:12px;
+
+    background:black;
+    color:white;
+
+    cursor:pointer;
+}
+
+.feedbackBtnContainer{
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:60px;
+}
+
+.feedbackBtn{
+    width:250px;
+
+    height:60px;
+
+    font-size:18px;
+}
+
+
+.detailPage{
+    display:flex;
+    justify-content:center;
+
+    padding:50px;
+}
+
+.detailContainer{
+    width:1100px;
+
+    border:2px solid #ddd;
+    border-radius:20px;
+
+    padding:40px;
+}
+
+.detailTop{
+    display:flex;
+
+    align-items:center;
+
+    gap:80px;
+
+    margin-bottom:50px;
+}
+
+.detailImage{
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:3px solid #ddd;
+}
+
+.introText h1{
+    font-size:48px;
+
+    margin-bottom:20px;
+}
+
+.introText h2{
+    font-size:28px;
+
+    font-weight:500;
+}
+
+.detailBox{
+    width:700px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border:2px solid #ddd;
+
+    border-radius:50px;
+
+    text-align:center;
+}
+
+.detailBox h2{
+    margin-bottom:20px;
+}
+
+.detailBox p{
+    font-size:20px;
+
+    line-height:1.8;
+}
+
+.personaProfile{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+
+.knowMoreChatBtn{
+    width:160px;
+    height:55px;
+
+    font-size:14px;
+    font-weight:500;
+
+    border:none;
+    border-radius:10px;
+
+    background:black;
+    color:white;
+
+    cursor:pointer;
+}
+
+.knowMoreChatBtn:hover{
+    opacity:0.9;
+}
+
+.aboutPage{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+}
+
+.aboutContainer{
+    width:900px;
+
+    border:2px solid #ddd;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    background:white;
+}
+
+.aboutContainer h1{
+    margin-bottom:40px;
+
+    font-size:42px;
+}
+
+.questionBlock{
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    margin-bottom:50px;
+}
+
+.questionBlock label{
+    width:300px;
+
+    font-size:30px;
+
+    font-weight:600;
+}
+
+.personaDropdown{
+    width:300px;
+
+    height:50px;
+
+    border-radius:10px;
+
+    padding:10px;
+
+    font-size:18px;
+}
+
+.whyInput{
+    width:450px;
+
+    height:180px;
+
+    resize:none;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    font-size:16px;
+}
+
+.submitBtn{
+    display:block;
+
+    margin:0 auto;
+
+    width:220px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:black;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+}
+
+.chatFeedbackPage{
+    max-width: 1100px;
+
+    margin: 40px auto;
+
+    padding: 50px;
+
+    border: 2px solid #dcdcdc;
+
+    border-radius: 20px;
+
+    background: white;
+}
+
+.feedbackTop{
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 50px;
+}
+
+.feedbackIntro{
+    flex: 1;
+}
+
+.feedbackIntro h1{
+    font-size: 42px;
+
+    margin-bottom: 30px;
+}
+
+.feedbackIntro p{
+    font-size: 24px;
+
+    line-height: 1.8;
+
+    max-width: 500px;
+}
+
+.feedbackPersonaImage{
+    width: 180px;
+
+    height: 180px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 3px solid #ddd;
+}
+
+.experienceBox{
+    width: 100%;
+
+    height: 220px;
+
+    border: 2px solid #d5d5d5;
+
+    border-radius: 15px;
+
+    resize: none;
+
+    padding: 20px;
+
+    font-size: 18px;
+
+    margin-bottom: 50px;
+}
+
+.ratingSection{
+    display:flex;
+    align-items:center;
+
+    gap:40px;
+
+    margin-bottom:50px;
+}
+
+.ratingSection h2{
+    font-size: 30px;
+
+    max-width: 400px;
+
+    line-height: 1.5;
+}
+
+.ratingInput{
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.ratingInput input{
+    width: 90px;
+
+    height: 60px;
+
+    border: 2px solid #d5d5d5;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    font-size: 24px;
+
+    font-weight: bold;
+}
+
+.ratingInput span{
+    font-size: 36px;
+
+    font-weight: bold;
+}
+
+.submitFeedbackBtn{
+    display: block;
+
+    margin: 0 auto;
+
+    width: 240px;
+
+    height: 60px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: black;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.submitFeedbackBtn:hover{
+    opacity: 0.9;
+}
+
+@media (max-width: 768px){
+
+    .feedbackTop{
+        flex-direction: column;
+
+        gap: 30px;
+    }
+
+    .ratingSection{
+        flex-direction: column;
+
+        gap: 25px;
+
+        align-items: flex-start;
+    }
+
+    .feedbackPersonaImage{
+        align-self: center;
+    }
+}
+
+.changeEmailPage{
+    min-height:80vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+}
+
+.changeEmailCard{
+    width:700px;
+
+    border:2px solid #dcdcdc;
+
+    border-radius:20px;
+
+    padding:50px;
+
+    text-align:center;
+
+    background:white;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.changeEmailCard h1{
+    font-size:36px;
+
+    margin-bottom:30px;
+}
+
+.changeEmailCard p{
+    font-size:20px;
+
+    line-height:1.6;
+
+    margin-bottom:40px;
+}
+
+.supportEmailBox{
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    font-size:24px;
+
+    font-weight:600;
+}
+
+.supportEmail{
+    color:#2563eb;
+
+    text-decoration:none;
+}
+
+.supportEmail:hover{
+    text-decoration:underline;
+}
+
+   
+
+/* CHANGE NAME PAGE */
+
+.changeNamePage{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+.changeNameCard{
+    width: 900px;
+
+    border: 2px solid #dcdcdc;
+    border-radius: 20px;
+
+    padding: 50px;
+
+    background-color: white;
+}
+
+.nameInputRow{
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 60px;
+}
+
+.changeNameLabel{
+    font-size: 32px;
+    font-weight: 600;
+}
+
+.changeNameInput{
+    width: 280px;
+    height: 55px;
+
+    padding: 12px;
+
+    border: 2px solid #d5d5d5;
+    border-radius: 10px;
+
+    font-size: 18px;
+
+    outline: none;
+}
+
+.changeNameInput:focus{
+    border-color: black;
+}
+
+.confirmNameButton{
+    display: block;
+
+    margin: 0 auto;
+
+    width: 220px;
+    height: 55px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: black;
+    color: white;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.confirmNameButton:hover{
+    opacity: 0.9;
+}
+   
+
+/*Authentication Pages */
+
+.authPage{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#f6f7fb;
+
+    padding:40px;
+}
+
+
+/* ==========================================
+   Card
+========================================== */
+
+.authCard{
+
+    width:450px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.authCard h1{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:12px;
+
+}
+
+.authCard p{
+
+    text-align:center;
+
+    color:#666;
+
+    margin-bottom:35px;
+
+    font-size:17px;
+
+}
+
+/* ==========================================
+   Input
+========================================== */
+
+.authInput{
+
+    width:100%;
+
+    height:55px;
+
+    padding:0 18px;
+
+    margin-bottom:18px;
+
+    border:1px solid #d7d7d7;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.25s;
+
+}
+
+.authInput:focus{
+
+    border-color:#111827;
+
+}
+
+/* ==========================================
+   Forgot Password
+========================================== */
+
+.forgotLink{
+
+    display:block;
+
+    text-align:right;
+
+    margin-bottom:28px;
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-size:15px;
+
+}
+
+.forgotLink:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ==========================================
+   Button
+========================================== */
+
+.authButton{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#111827;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+.authButton:hover{
+
+    background:#1f2937;
+
+}
+
+
+/* Footer */
+
+.authFooter{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    font-size:16px;
+
+}
+
+.authFooter a{
+
+    margin-left:6px;
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+
+.authFooter a:hover{
+
+    text-decoration:underline;
+
+}
+
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:550px){
+
+    .authCard{
+
+        width:100%;
+
+        padding:35px 25px;
+
+    }
+
+    .authCard h1{
+
+        font-size:34px;
+
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE / MOBILE STYLES
+========================================== */
+
+@media (max-width: 768px) {
+
+  /* --- Navbar --- */
+  .navbar {
+    padding: 15px 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .buttonContainer {
+    gap: 8px;
+  }
+
+  button {
+    padding: 10px 18px;
+    font-size: 15px;
+  }
+
+  /* --- Card Grid (Home Page) --- */
+  .cardGrid {
+    grid-template-columns: 1fr;
+    padding: 15px 20px;
+    gap: 20px;
+  }
+
+  .cardTop {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .imageSection {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .personaImage {
+    width: 100px;
+    height: 100px;
+  }
+
+  .personaName {
+    font-size: 1.3rem;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .infoRow {
+    font-size: 1rem;
+  }
+
+  .sectionHeader {
+    padding-left: 20px;
+  }
+
+  /* ============================================
+     CHAT PAGE — aggressive space reclaim
+     Goal: chatMessages gets ALL remaining height
+  ============================================ */
+
+  /* 1. Page is a fixed full-screen flex column */
+  .chatPage {
+    height: 100dvh;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* 2. chatMain fills everything below the top bar */
+  .chatMain {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  /* 3. chatContent is also a flex column, fills chatMain */
+  .chatContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 0;
+  }
+
+  /* 4. Sidebar becomes a single compact horizontal top bar */
+  .chatSidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-shrink: 0;
+    flex-wrap: nowrap;
+    padding: 6px 12px;
+    border-bottom: 1px solid #ddd;
+    gap: 8px;
+    overflow: hidden;
+    /* Kill any column height it had before */
+    height: auto;
+    min-height: 0;
+  }
+
+  /* Hide the vertical divider */
+  .verticalDivider {
+    display: none;
+  }
+
+  /* Shrink avatar to icon size */
+  .personaAvatar {
+    width: 36px !important;
+    height: 36px !important;
+    flex-shrink: 0;
+  }
+
+  /* Name inline, tiny */
+  .chatSidebar .personaName,
+  .personaHeader .personaName {
+    font-size: 0.95rem;
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 90px;
+  }
+
+  /* Message counter: ultra compact, inline */
+  .messageCounter {
+    width: auto;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 4px 8px;
+    font-size: 11px;
+    line-height: 1.3;
+    border-radius: 8px;
+    flex-shrink: 0;
+  }
+
+  .messageCounter p {
+    font-size: 10px;
+    margin: 0;
+  }
+
+  .messageCounter h3 {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  /* Buttons: small pill shape */
+  .rateBtn,
+  .knowMoreChatBtn {
+    width: auto;
+    height: 30px;
+    padding: 0 10px;
+    font-size: 11px;
+    border-radius: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Hide the personaHeader layout used on desktop */
+  .personaHeader {
+    display: contents; /* let children participate in sidebar flex */
+  }
+
+  /* 5. Intro section (greeting + welcome bubble): compact, no wasted space */
+  .introSection {
+    flex-shrink: 0;
+    padding: 8px 12px 0;
+    margin: 0;
+    text-align: center;
+  }
+
+  .introSection h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+
+  .botBubble {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 14px;
+    font-size: 13px;
+    line-height: 1.5;
+    border-radius: 14px;
+    margin-bottom: 0;
+  }
+
+  /* 6. Messages area: THE star — gets all remaining space, scrolls */
+  .chatMessages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 12px;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Chat bubbles */
+  .userBubble {
+    max-width: 82%;
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  .aiBubble {
+    max-width: 82%;
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+
+  /* 7. Input bar: pinned at bottom, minimal height */
+   .inputArea {
+    flex-shrink: 0;
+    padding: 8px 12px;
+    padding-bottom: max(16px, env(safe-area-inset-bottom, 16px));
+    gap: 8px;
+    border-top: 1px solid #ddd;
+    background: white;
+    display: flex;
+    align-items: center;
+  } 
+
+  .messageInput {
+    flex: 1;
+    width: 100%;
+    max-width: 100%;
+    height: 42px;
+    font-size: 15px;
+    padding: 0 14px;
+  }
+
+  .sendButton {
+    width: 65px;
+    height: 42px;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+
+  /* Legacy selectors that might interfere — neutralise */
+  .chatLayout {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .chatArea {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding-top: 0;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    gap: 8px;
+    margin-top: 0;
+  }
+
+  .chatHeader {
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px;
+    margin-bottom: 0;
+  }
+
+  /* --- Detail Page --- */
+  .detailPage { padding: 20px 15px; }
+  .detailContainer { width: 100%; padding: 20px; }
+  .detailTop {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .introText h1 { font-size: 32px; }
+  .introText h2 { font-size: 20px; }
+  .detailBox { width: 100%; padding: 25px 20px; border-radius: 20px; }
+  .detailBox p { font-size: 16px; }
+
+  /* --- Feedback Page --- */
+  .feedbackPage { padding: 20px 15px; }
+  .feedbackTop { grid-template-columns: 1fr; gap: 20px; margin-bottom: 30px; }
+  .feedbackIntro { width: 100%; }
+  .feedbackIntro h1 { font-size: 28px; margin-bottom: 15px; }
+  .feedbackIntro p { font-size: 16px; }
+  .feedbackBanner { height: 200px; }
+  .ratingSection { flex-direction: column; gap: 15px; align-items: flex-start; }
+  .ratingSection h2 { width: 100%; }
+  .experienceSection { grid-template-columns: 1fr; gap: 10px; }
+  .experienceSection h2 { width: 100%; }
+  .feedbackTextarea { max-width: 100%; }
+
+  /* --- Chat Feedback Page --- */
+  .chatFeedbackPage { margin: 15px; padding: 25px 20px; }
+  .feedbackIntro h1 { font-size: 30px; }
+  .feedbackIntro p { font-size: 18px; max-width: 100%; }
+  .feedbackPersonaImage { width: 120px; height: 120px; align-self: center; }
+
+  /* --- Profile Page --- */
+  .profilePage { padding: 20px 15px; align-items: flex-start; }
+  .profileCard { width: 100%; padding: 25px 20px; }
+  .profileTitle { margin-bottom: 30px; }
+  .profileRow { grid-template-columns: 1fr; gap: 8px; margin-bottom: 30px; }
+  .profileLabel { font-size: 20px; }
+  .profileValue { font-size: 18px; }
+  .changeBtn { width: 100%; }
+  .feedbackBtnContainer { margin-top: 30px; }
+
+  /* --- About Page --- */
+  .aboutPage { padding: 20px 15px; align-items: flex-start; }
+  .aboutContainer { width: 100%; padding: 25px 20px; }
+  .aboutContainer h1 { font-size: 30px; margin-bottom: 25px; }
+  .questionBlock { flex-direction: column; gap: 12px; margin-bottom: 30px; }
+  .questionBlock label { width: 100%; font-size: 22px; }
+  .personaDropdown { width: 100%; }
+  .whyInput { width: 100%; }
+
+  /* --- Change Name Page --- */
+  .changeNamePage { padding: 20px 15px; }
+  .changeNameCard { width: 100%; padding: 25px 20px; }
+  .nameInputRow { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 30px; }
+  .changeNameLabel { font-size: 22px; }
+  .changeNameInput { width: 100%; }
+
+  /* --- Change Email Page --- */
+  .changeEmailPage { padding: 20px 15px; }
+  .changeEmailCard { width: 100%; padding: 25px 20px; }
+  .changeEmailCard h1 { font-size: 26px; }
+  .changeEmailCard p { font-size: 16px; }
+  .supportEmailBox { flex-direction: column; font-size: 18px; gap: 10px; }
+
+  /* --- Auth Pages --- */
+  .authCard { width: 100%; padding: 30px 20px; }
+  .authCard h1 { font-size: 32px; }
+
+  /* --- Footer --- */
+  .footer { padding: 20px 15px; margin-top: 30px; }
+  .footerText { font-size: 16px; }
+  .socialLinks { gap: 18px; }
+
+  /* --- Hero / Primary Button --- */
+  .primaryButton { position: static; margin-bottom: 10px; }
+  .heroHeader { min-height: 0; padding: 10px 20px; }
+
+  /* --- Submit / Action Buttons --- */
+  .submitButton, .submitBtn, .submitFeedbackBtn, .feedbackBtn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .personaGroup { flex-wrap: wrap; }
+}
+
+/* ==========================================
+   SMALL PHONES (max 480px)
+========================================== */
+@media (max-width: 480px) {
+
+  .personaName { font-size: 1.2rem; }
+  .introSection h2 { font-size: 15px; }
+  .detailImage { width: 120px !important; height: 120px !important; }
+  .introText h1 { font-size: 26px; }
+  .ratingInput input { width: 70px; height: 50px; font-size: 20px; }
+  .ratingSection h2 { font-size: 20px; }
+  .knowMoreBtn { width: 100%; }
+  .talkBtn { font-size: 16px; padding: 10px; }
+  .messageCounter h3 { font-size: 13px; }
+
+  .chatMessages { padding: 8px 10px; }
+  .userBubble, .aiBubble { max-width: 90%; font-size: 13px; }
+
+  /* Even tighter sidebar on tiny phones */
+  .chatSidebar .personaName,
+  .personaHeader .personaName {
+    max-width: 60px;
+    font-size: 0.85rem;
+  }
+
+  .rateBtn, .knowMoreChatBtn {
+    height: 26px;
+    padding: 0 8px;
+    font-size: 10px;
+  }
+}
+
+.ratingInput button {
+  width: 35px;
+  height: 35px;
+  padding: 0;
+  font-size: 20px;
+  border-radius: 50%;
+  background-color: white;
+  color: black;
+  border: 2px solid #ccc;
+  cursor: pointer;
+}
+
+
+
+
+
+
+

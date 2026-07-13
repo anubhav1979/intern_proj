@@ -1,0 +1,2 @@
+This directory can contain static assets such as images, icons, or other
+publicly served files.  Add your assets here as needed.
